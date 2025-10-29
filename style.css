@@ -1,0 +1,19 @@
+body {
+  font-family: cursive;
+  text-align: center;
+  background: linear-gradient(rgb(225, 0, 0), rgb(0, 0, 225));
+  min-height: 100vh;
+}
+
+ul {
+  list-style: circle;
+}
+
+h1 {
+  color: blue;
+  font-size: 50px;
+}
+
+h2 {
+  color: rgb(150, 0, 225);
+}
